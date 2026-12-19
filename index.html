@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+  background: #111b21;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  padding-top: 40vh;
+}
+#final { display: none; }
+.barra {
+  background: #333;
+  width: 80%;
+  margin: auto;
+  border-radius: 10px;
+}
+.progreso {
+  background: #25d366;
+  width: 99%;
+  height: 15px;
+  border-radius: 10px;
+}
+</style>
+</head>
+<body>
+
+<div id="broma">
+  <h2>⚠️ WhatsApp no responde</h2>
+  <p>Recuperando mensajes...</p>
+  <div class="barra">
+    <div class="progreso"></div>
+  </div>
+  <p>99%</p>
+</div>
+
+<div id="final">
+  <h1>😂 ¡Te engañé!</h1>
+  <p>Era una broma de tu amigo.</p>
+</div>
+
+<script>
+setTimeout(function() {
+  document.getElementById("broma").style.display = "none";
+  document.getElementById("final").style.display = "block";
+}, 5000);
+</script>
+
+</body>
+</html>
